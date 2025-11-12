@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.carnet.controller.MainController">
+  <top>
+    <ToolBar>
+      <Label text="Carnet de Voyage - JavaFX"/>
+    </ToolBar>
+  </top>
+  <center>
+    <VBox spacing="10" padding="10">
+      <TableView fx:id="table" prefHeight="300">
+        <columns>
+          <TableColumn fx:id="colDestination" text="Destination" prefWidth="200"/>
+          <TableColumn fx:id="colDates" text="Dates" prefWidth="200"/>
+          <TableColumn fx:id="colBudget" text="Budget" prefWidth="100"/>
+        </columns>
+      </TableView>
+      <HBox spacing="10">
+        <VBox spacing="5">
+          <Label text="Destination"/>
+          <TextField fx:id="tfDestination"/>
+          <Label text="Dates (YYYY-MM-DD)"/>
+          <HBox spacing="5">
+            <TextField fx:id="tfStartDate" promptText="Début"/>
+            <TextField fx:id="tfEndDate" promptText="Fin"/>
+          </HBox>
+          <Label text="Budget"/>
+          <TextField fx:id="tfBudget"/>
+        </VBox>
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+          <Label text="Notes"/>
+          <TextArea fx:id="taNotes" prefRowCount="6"/>
+        </VBox>
+      </HBox>
+      <HBox spacing="10">
+        <Button fx:id="btnAdd" text="Ajouter" onAction="#onAdd"/>
+        <Button fx:id="btnDelete" text="Supprimer" onAction="#onDelete"/>
+      </HBox>
+    </VBox>
+  </center>
+</BorderPane>
