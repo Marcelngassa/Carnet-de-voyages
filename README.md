@@ -1,14 +1,17 @@
-# Carnet de Voyage - JavaFX
-Projet d'exemple : une application JavaFX pour gérer un carnet de voyages.
+Carnet de Voyage
 
-## Prérequis
-- Java 17+
-- Maven
-- (Optional) IntelliJ IDEA ou Eclipse
+Auteur : Marcel Ngassa
+Technologies : Java, JavaFX, Maven
+Statut : Projet d'entreprise / une partie du projet le projet globale se trouv sur le git de l'entreprise non accéssible au public
 
-## Lancer le projet
-```bash
-mvn clean javafx:run
-```
+Description
 
-Les données sont sauvegardées dans `data/trips.json`.
+Le Carnet de Voyage est une application de gestion de voyages personnels permettant à l’utilisateur de :
+
+Ajouter, modifier et supprimer des voyages
+
+Consulter les détails d’un voyage
+
+Organiser ses voyages de manière simple et intuitive
+
+L’application est développée en Java avec l’interface graphique JavaFX et utilise Maven pour la gestion des dépendances.
